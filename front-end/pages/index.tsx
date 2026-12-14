@@ -2,7 +2,6 @@ import Head from 'next/head';
 import { Box, Heading, Container, Text, Button, Stack, createIcon, Center, Spinner } from '@chakra-ui/react';
 import { useEffect } from 'react';
 import { useGetUser } from '../hooks/useSyncUser';
-import Link from 'next/link';
 
 export default function Home() {
   const { getUser, getUserData, getUserLoading, getUserError } = useGetUser();
@@ -33,7 +32,7 @@ export default function Home() {
     <>
       <Head>
         <title>SaaS Setup</title>
-        <meta name="description" content="Created by Simon Hoiberg" />
+        <meta name="description" content="SaaS application" />
         <link rel="icon" href="/favicon.ico" />
       </Head>
 
@@ -48,9 +47,6 @@ export default function Home() {
           <Text color={'gray.500'}>
             This is the home page of your SaaS. You are now signed in, and you can start doing... whatever you are here
             to do 🙌
-            <br />
-            <br />
-            Remember to like the <Link href="">GitHub repo</Link> and give Simon a like on YouTube.
           </Text>
           <Stack direction={'column'} spacing={3} align={'center'} alignSelf={'center'} position={'relative'}>
             <Button
